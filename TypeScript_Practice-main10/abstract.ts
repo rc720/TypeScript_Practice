@@ -4,7 +4,7 @@ abstract class Animal{
 
 class Dog extends Animal{
     animalSound(): void {
-        console.log("Dog is Barking");
+        console.log("Dog is Barking");  
         
     }
 
